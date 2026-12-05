@@ -26,7 +26,7 @@ This project analyzes the keywords of articles to find which topics are connecte
 | File | Description |
 |------|-------------|
 | `RodrigoMamede.Project 3.ipynb` | Jupyter notebook with all tasks and code |
-| `keywords_data.csv` | Dataset: each row is an article, with its title and keywords (Keyword 1, Keyword 2, ...) | It is inside the folder `data`
+| `keywords_data.csv` | Dataset: each row is an article, with its title and keywords (Keyword 1, Keyword 2, ...) It is inside the folder `data`| 
 | `README.md` | This file |
 
 ## Tasks
